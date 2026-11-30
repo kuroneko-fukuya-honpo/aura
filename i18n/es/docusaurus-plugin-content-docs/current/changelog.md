@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Disponible en Google Play: 1.0.0-566**
+**Disponible en Google Play: 1.0.0-568**
 
 Esta página enumera los cambios desde la primera versión en inglés (1.0.0-426).
 Los cambios anteriores solo están en japonés.
@@ -18,7 +18,7 @@ Cada encabezado es una versión publicada en Google Play. Un encabezado marcado 
 
 ---
 
-## 1.0.0-568 (en revisión · 2026-11-30)
+## 1.0.0-568 (publicada · 2026-11-30)
 
 - El audio crea la voz de cada tema en cuanto tiene guion, así termina antes (1.0.0-568)
 - La descarga de voces muestra barra, % y tiempo restante en la notificación y al pie de la pantalla; si se detiene, el motivo y Reintentar (1.0.0-567)

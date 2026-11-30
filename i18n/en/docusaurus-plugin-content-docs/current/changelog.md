@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Available on Google Play: 1.0.0-566**
+**Available on Google Play: 1.0.0-568**
 
 This page lists changes starting from the first English release (1.0.0-426).
 Earlier changes are listed only in Japanese.
@@ -18,7 +18,7 @@ Each heading is a version released on Google Play. A heading marked **in review*
 
 ---
 
-## 1.0.0-568 (under review · 2026-11-30)
+## 1.0.0-568 (released · 2026-11-30)
 
 - The audio edition starts voicing each topic as soon as its script is ready, so it finishes sooner (1.0.0-568)
 - Voice downloads show a bar, % and time left in the notification and at the bottom of the screen, with the reason and Retry if they stop (1.0.0-567)
