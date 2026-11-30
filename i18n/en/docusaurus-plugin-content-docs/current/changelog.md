@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Available on Google Play: 1.0.0-429**
+**Available on Google Play: 1.0.0-566**
 
 This page lists changes starting from the first English release (1.0.0-426).
 Earlier changes are listed only in Japanese.
@@ -17,6 +17,37 @@ Earlier changes are listed only in Japanese.
 Each heading is a version released on Google Play. A heading marked **in review** is waiting for Google's review. To check your version, go to Settings > Info & support in the app.
 
 ---
+
+## 1.0.0-568 (under review · 2026-11-30)
+
+- The audio edition starts voicing each topic as soon as its script is ready, so it finishes sooner (1.0.0-568)
+- Voice downloads show a bar, % and time left in the notification and at the bottom of the screen, with the reason and Retry if they stop (1.0.0-567)
+- 30-day reports finish faster on devices with very many articles (1.0.0-567)
+
+## 1.0.0-566 (released · 2026-11-30)
+
+- If you tap Listen while a report's audio is being made, it now plays as soon as that audio is ready (1.0.0-566)
+- The progress bar and the notification now show the same % and time left, and the time left near the end is no longer too long (1.0.0-566)
+- Folders of English articles now say "The audio will be in English" before you make a report (1.0.0-566)
+- AURA Brief reports were rebuilt: articles are grouped into events each day, picking the stories covered by the most outlets and the biggest jumps. English and Spanish articles count together with Japanese ones about the same event (1.0.0-459)
+- AURA Brief now starts from "Pick topics and create": reports on your topics show the daily flow, word trends, outlets and countries, and you can follow progress on the same screen (1.0.0-503)
+- Reports follow the sample layout: "Overview" and "Side by side" after the cover, "The whole story" for each event (start, busiest day, latest), and "This week's finds" (1.0.0-531)
+- Follow-ups about the same company or name are grouped, and the same name in Latin letters and katakana counts as one (1.0.0-519)
+- Fixed PowerPoint, PDF and other exports: PowerPoint includes the audio, and text no longer spills off or gets cut on a page (1.0.0-538)
+- 30-day reports no longer stop for lack of memory on devices with very many articles (1.0.0-522)
+- New keywords first collect the last 30 days of articles. AURA asks Google less often and backs off gently when refused (1.0.0-511)
+
+## 1.0.0-454 (released · 2026-11)
+
+- Spanish (Latin America) is now supported (1.0.0-439)
+- Subscribe to pages without RSS, and to Ameba, FC2, livedoor and Medium blogs (1.0.0-453)
+- Unusual activity alerts when a keyword gets more than 3× its usual articles, and "Today in 3 lines" at the top of AURA Brief (1.0.0-438)
+- "How the world covered it" in Brief, following keywords in other countries, following topics, and weekly reports with Markdown export (Plus) (1.0.0-440)
+- On tablets and unfolded phones, the list and the article sit side by side, and settings and Brief use a comfortable width (1.0.0-436)
+- Full text and images of Google News articles are fetched in the background right after they arrive (1.0.0-451)
+- "5-minute books" from Kuroneko Fukuya Honpo, with read-aloud (1.0.0-448)
+- Fixed reports sometimes stopping as they started on some Android 16 devices (1.0.0-431)
+- Fixed the voice component sometimes failing to download and stopping at 0% (1.0.0-454)
 
 ## 1.0.0-429 (released · 2026-11-01)
 
