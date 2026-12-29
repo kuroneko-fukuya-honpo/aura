@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Available on Google Play: 1.0.0-568**
+**Available on Google Play: 1.0.0-662**
 
 This page lists changes starting from the first English release (1.0.0-426).
 Earlier changes are listed only in Japanese.
@@ -17,6 +17,21 @@ Earlier changes are listed only in Japanese.
 Each heading is a version released on Google Play. A heading marked **in review** is waiting for Google's review. To check your version, go to Settings > Info & support in the app.
 
 ---
+
+## 1.0.0-662 (released · 2026-12-27)
+
+- Keyword subscriptions have a new option to show only articles whose headline contains all the words (1.0.0-606)
+- "Recommend to a friend" was added to Settings (1.0.0-602)
+- Refreshing articles is faster, especially with many keyword subscriptions (1.0.0-617)
+- The article list appears sooner after startup (1.0.0-618)
+- Numbers and topics appear sooner when you open AURA Brief (1.0.0-612)
+- Reports, the audio edition and exports such as PowerPoint finish sooner (1.0.0-615)
+- Reports and audio keep building with the screen off (1.0.0-584)
+- AI summaries and the audio edition retry once automatically when the service has a temporary problem (1.0.0-587)
+- A notice above the list tells you when Battery Saver pauses auto refresh (1.0.0-605)
+- All screens were reviewed: easier taps, TalkBack, wide and folded layouts, and line breaks (1.0.0-656)
+- Large numbers, such as article counts, now use thousands separators (1.0.0-658)
+- The setting that polishes text with on-device AI now appears only on devices set to Japanese (1.0.0-661)
 
 ## 1.0.0-568 (released · 2026-11-30)
 

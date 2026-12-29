@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Disponible en Google Play: 1.0.0-568**
+**Disponible en Google Play: 1.0.0-662**
 
 Esta página enumera los cambios desde la primera versión en inglés (1.0.0-426).
 Los cambios anteriores solo están en japonés.
@@ -17,6 +17,21 @@ Los cambios anteriores solo están en japonés.
 Cada encabezado es una versión publicada en Google Play. Un encabezado marcado como **en revisión** está esperando la revisión de Google. Para ver tu versión, ve a Configuración > Información y ayuda en la app.
 
 ---
+
+## 1.0.0-662 (publicada · 2026-12-27)
+
+- Las suscripciones por palabras tienen una opción nueva para mostrar solo artículos cuyo titular contiene todas las palabras (1.0.0-606)
+- Añadimos "Recomendar a un amigo" en Configuración (1.0.0-602)
+- Actualizar los artículos es más rápido, sobre todo con muchas suscripciones por palabras (1.0.0-617)
+- La lista de artículos aparece antes al abrir la app (1.0.0-618)
+- Los números y los temas aparecen antes al abrir AURA Brief (1.0.0-612)
+- Los informes, el audio y las exportaciones como PowerPoint terminan antes (1.0.0-615)
+- Los informes y el audio se siguen creando con la pantalla apagada (1.0.0-584)
+- Los resúmenes con IA y el audio se reintentan una vez de forma automática si el servicio tiene un problema temporal (1.0.0-587)
+- Un aviso sobre la lista indica cuándo el ahorro de batería pausa la actualización automática (1.0.0-605)
+- Revisamos todas las pantallas: toques más fáciles, TalkBack, pantallas anchas y plegadas, y saltos de línea (1.0.0-656)
+- Los números grandes, como la cantidad de artículos, ahora llevan separador de miles (1.0.0-658)
+- La opción que mejora el texto con la IA del dispositivo ahora solo aparece en dispositivos en japonés (1.0.0-661)
 
 ## 1.0.0-568 (publicada · 2026-11-30)
 
