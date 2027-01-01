@@ -9,7 +9,7 @@ sidebar_position: 70
 
 AURA (Article Update & Reading Assistant)
 
-**Disponible en Google Play: 1.0.0-662**
+**Disponible en Google Play: 1.0.0-673**
 
 Esta página enumera los cambios desde la primera versión en inglés (1.0.0-426).
 Los cambios anteriores solo están en japonés.
@@ -17,6 +17,20 @@ Los cambios anteriores solo están en japonés.
 Cada encabezado es una versión publicada en Google Play. Un encabezado marcado como **en revisión** está esperando la revisión de Google. Para ver tu versión, ve a Configuración > Información y ayuda en la app.
 
 ---
+
+## 1.0.0-673 (publicada · 2027-01-01)
+
+- Corregido el gran consumo de datos al actualizar palabras clave en japonés (1.0.0-666)
+- Las imágenes muy grandes ya no se descargan por adelantado (1.0.0-667)
+- Si la actualización de Google News se detiene a medias, ninguna palabra clave queda atrás (1.0.0-663)
+- Menos consultas a Google News, y sus artículos se abren antes (1.0.0-664)
+- AURA Brief ya no mezcla artículos sin relación ni repite nombres de temas (1.0.0-667)
+- AURA Brief ya no indica caídas falsas en períodos con pocos artículos (1.0.0-673)
+- La página de un solo medio en AURA Brief ya no incluye temas de otros medios (1.0.0-670)
+- Eliminamos escrituras y reintentos innecesarios en segundo plano (1.0.0-668)
+- El almacenamiento y el borrado total incluyen ahora los datos de páginas web (1.0.0-671)
+- Corregidas algunas tarjetas duplicadas (1.0.0-671)
+- Configuración enlaza ahora al nuevo sitio oficial (1.0.0-672)
 
 ## 1.0.0-662 (publicada · 2026-12-27)
 
